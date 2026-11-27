@@ -8,7 +8,8 @@ A pocket music controller: a little dome with a screen that shows what's playing
 |---|---|
 | **Android app** | [Spoti.apk](https://github.com/bakar-ali/spoti/releases/latest/download/Spoti.apk) |
 | **Windows app** | [Spoti.exe](https://github.com/bakar-ali/spoti/releases/latest/download/Spoti.exe) |
-| **User manual** (PDF, A4) | [Spoti-Manual.pdf](Spoti-Manual.pdf) |
+| **User manual** (A5, to read on screen) | [Spoti-Manual.pdf](Spoti-Manual.pdf) |
+| **Printable booklet** (A4) | [Spoti-Manual-booklet.pdf](Spoti-Manual-booklet.pdf): print double-sided (flip on the short edge) at 100%, then fold in half and staple in the middle |
 
 All versions: [Releases](https://github.com/bakar-ali/spoti/releases).
 
